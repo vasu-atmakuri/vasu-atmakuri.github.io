@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Retrieval or Exact Computation? Local Language Models for Question Answering over System Logs</title>
+<meta name="description" content="Accepted paper, ICAAIC 2027. Compares retrieval and tool-based exact computation for question answering over system logs with five locally run open language models.">
+<meta name="citation_title" content="Retrieval or Exact Computation? Local Language Models for Question Answering over System Logs">
+<meta name="citation_author" content="Atmakuri, Vasu">
+<meta name="citation_author_institution" content="Independent Researcher, Dallas, TX, USA">
+<meta name="citation_author_orcid" content="0009-0007-5955-2466">
+<meta name="citation_publication_date" content="2027">
+<meta name="citation_conference_title" content="5th International Conference on Applied Artificial Intelligence and Computing (ICAAIC 2027)">
+<meta name="citation_publisher" content="IEEE">
+<meta name="citation_pdf_url" content="https://vasu-atmakuri.github.io/papers/Atmakuri_ICAAIC2027_Retrieval_or_Exact_Computation_accepted_version.pdf">
+<meta name="citation_keywords" content="system log analysis; log question answering; retrieval-augmented generation; tool-using LLM agents; local large language models">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<main>
+<p class="links"><a href="../index.html">Vasu Atmakuri</a></p>
+<h1>Retrieval or Exact Computation? Local Language Models for Question Answering over System Logs</h1>
+<p>Vasu Atmakuri, Independent Researcher, Dallas, TX, USA</p>
+<p class="muted">Accepted at the 5th International Conference on Applied Artificial Intelligence and Computing (ICAAIC 2027), IEEE. Paper ID ICAAIC-125.</p>
+<p class="links"><a href="Atmakuri_ICAAIC2027_Retrieval_or_Exact_Computation_accepted_version.pdf">PDF (accepted version)</a><a href="https://github.com/vasu-atmakuri/agentic_rag_log_analysis_heterogeneous_logs">Code, benchmark and run records</a></p>
+
+<h2>Abstract</h2>
+<p class="abstract">Language models answer questions about system logs either from retrieved lines or by calling tools that compute over the whole log. We compare both interfaces with five open models run locally, on 626 frozen questions over eleven log sources with gold answers computed from the dataset annotations, in 59,801 runs. What decides is the operation an answer requires. For counts, time windows and comparisons, a tool agent is the most accurate method with every model. For facts stated in one record, BM25 retrieval is far stronger, and for first-occurrence lookups the winner depends on the model's tool skill. With 50 retrieved lines, BM25 matches the agents overall for three models; only the two Qwen models keep a clear agent advantage. Exact computation with the correct query reproduces every computable answer, while the best agent reaches 57.9% on the same questions: the gap lies in formulating queries.</p>
+<p class="muted">Index terms: system log analysis, log question answering, retrieval-augmented generation, tool-using LLM agents, local large language models.</p>
+
+<h2 id="cite">Citation</h2>
+<pre>@inproceedings{atmakuri2027retrieval,
+  author    = {Atmakuri, Vasu},
+  title     = {Retrieval or Exact Computation? Local Language Models for Question Answering over System Logs},
+  booktitle = {Proceedings of the 5th International Conference on Applied Artificial Intelligence and Computing (ICAAIC 2027)},
+  publisher = {IEEE},
+  year      = {2027}
+}</pre>
+
+<p class="notice">&copy; 2027 IEEE. Personal use of this material is permitted. Permission from IEEE must be obtained for all other uses, in any current or future media, including reprinting/republishing this material for advertising or promotional purposes, creating new collective works, for resale or redistribution to servers or lists, or reuse of any copyrighted component of this work in other works. The final published version will be available on IEEE Xplore; its DOI will be added here after publication.</p>
+</main>
+</body>
+</html>
