@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>When Does Learned Pooling Fail at Relational Joins? Empirical Scaling, Architectural Mechanisms, and Benchmark Limits</title>
+<meta name="description" content="Preprint. When does learned pooling at foreign-key joins fail in relational deep learning? 8,536 controlled training runs and 776 runs on RelBench databases.">
+<meta name="citation_title" content="When Does Learned Pooling Fail at Relational Joins? Empirical Scaling, Architectural Mechanisms, and Benchmark Limits">
+<meta name="citation_author" content="Atmakuri, Vasu">
+<meta name="citation_author_institution" content="Independent Researcher, Dallas, TX, USA">
+<meta name="citation_author_orcid" content="0009-0007-5955-2466">
+<meta name="citation_publication_date" content="2026/12/18">
+<meta name="citation_pdf_url" content="https://vasu-atmakuri.github.io/papers/Atmakuri_2026_Learned_Pooling_Relational_Joins_preprint.pdf">
+<meta name="citation_keywords" content="relational deep learning; graph neural networks; foreign-key joins; set aggregation; representation bottlenecks; empirical scaling laws; attention-based aggregation; RelBench">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<main>
+<p class="links"><a href="../index.html">Vasu Atmakuri</a></p>
+<h1>When Does Learned Pooling Fail at Relational Joins? Empirical Scaling, Architectural Mechanisms, and Benchmark Limits</h1>
+<p>Vasu Atmakuri, Independent Researcher, Dallas, TX, USA</p>
+<p class="muted">Preprint, December 2026. Under review.</p>
+<p class="links"><a href="Atmakuri_2026_Learned_Pooling_Relational_Joins_preprint.pdf">PDF (preprint)</a><a href="https://github.com/vasu-atmakuri/join_bottleneck_ratio_relational_deep_learning">Code, data and run records</a></p>
+
+<h2>Abstract</h2>
+<p class="abstract">Relational deep learning compresses the variable-size set of child rows at every foreign-key join into a fixed-width parent embedding. We study when this fails in 8,536 controlled training runs and 776 runs on RelBench databases. On query-dependent set targets, the accuracy of sum and mean aggregation declines smoothly with the Join Bottleneck Ratio JBR = K&middot;H<sub>row</sub>/d, which we treat as an empirical difficulty index, not a capacity bound. An empirically corrected scaling relation, K&middot;H<sub>row</sub><sup>a<sub>H</sub></sup>/d<sup>a<sub>d</sub></sup> with a<sub>H</sub> = 0.92 (95% CI [0.63, 1.08]) and a<sub>d</sub> = 0.22 ([0.13, 0.33]), frozen before new runs, predicts 36 unseen configurations with R<sup>2</sup> = 0.85 and 0.89, against 0.48 for the original ratio. A ten-parameter quadratic regression does about as well. Attention with the parent as query tolerates about 3.8 times larger ratios (a seed-level estimate), a parent-to-child message before sum pooling about 3 times, and an exact-match bit removes the failure, which locates the difficulty in learning query-dependent child features; at the tested budgets width barely helps. The relation transfers to message passing, and on three task families and three data distributions it was not fitted on it orders difficulty better than the original ratio in every case, although the failure point shifts by a factor of 0.76 to 1.87. On real RelBench tables with planted labels that require one specific child row, accuracy falls from 0.97 to 0.64 as children grow from 4 to 64, while count-type labels stay at 1.00. On twelve original RelBench tasks the ratio does not predict difficulty, and fair attention changes AUROC by &minus;0.4 points (95% CI [&minus;1.6, 0.6]). Difficulty depends on what the label needs from the set, not on how much the set contains.</p>
+<p class="muted">Index terms: relational deep learning, graph neural networks, foreign-key joins, set aggregation, representation bottlenecks, empirical scaling laws, attention-based aggregation, RelBench.</p>
+
+<h2 id="cite">Citation</h2>
+<pre>@misc{atmakuri2026learnedpooling,
+  author = {Atmakuri, Vasu},
+  title  = {When Does Learned Pooling Fail at Relational Joins? Empirical Scaling, Architectural Mechanisms, and Benchmark Limits},
+  year   = {2026},
+  note   = {Preprint},
+  url    = {https://vasu-atmakuri.github.io/papers/learned-pooling-relational-joins.html}
+}</pre>
+
+<p class="notice">This is the author's preprint. If the paper is accepted for publication, this page will be updated with the publication details and the publisher's notice.</p>
+</main>
+</body>
+</html>
