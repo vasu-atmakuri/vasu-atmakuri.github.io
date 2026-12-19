@@ -14,6 +14,7 @@
 <meta name="citation_author_orcid" content="0009-0003-9788-8949">
 <meta name="citation_publication_date" content="2026/12">
 <meta name="citation_pdf_url" content="https://vasu-atmakuri.github.io/papers/Atmakuri_Kidambi_2026_One_Market_Many_Names_preprint.pdf">
+<meta name="citation_doi" content="10.13140/RG.2.2.20385.85609">
 <meta name="citation_keywords" content="information quality; entity resolution; data harmonisation; administrative healthcare data; pharmaceutical market concentration; RxNorm; decision support systems">
 <link rel="stylesheet" href="../style.css">
 </head>
@@ -23,7 +24,7 @@
 <h1>One market, many names: entity resolution and measurement error in US Medicaid drug markets</h1>
 <p>Vasu Atmakuri and Souseelya Kidambi, Independent Researchers, Dallas, TX, USA</p>
 <p class="muted">Preprint, December 2026. Under review.</p>
-<p class="links"><a href="Atmakuri_Kidambi_2026_One_Market_Many_Names_preprint.pdf">PDF (preprint)</a><a href="https://github.com/vasu-atmakuri/pharmaceutical_supply_disruption_research">Code, normalisation map and validation artifacts</a></p>
+<p class="links"><a href="Atmakuri_Kidambi_2026_One_Market_Many_Names_preprint.pdf">PDF (preprint)</a><a href="https://doi.org/10.13140/RG.2.2.20385.85609">DOI: 10.13140/RG.2.2.20385.85609</a><a href="https://github.com/vasu-atmakuri/pharmaceutical_supply_disruption_research">Code, normalisation map and validation artifacts</a></p>
 
 <h2>Abstract</h2>
 <p class="abstract"><b>Background.</b> Labeler concentration in US drug markets is measured by counting labelers inside a market built from active ingredient, dosage form and route of administration. An implementation using public administrative data has to derive all three from a product listing, whose non-proprietary ingredient name is unnormalised and whose dosage-form string does not identify route. The measurement error this introduces into concentration statistics has not been characterised. <b>Methods.</b> We built a national quarterly panel of Medicaid State Drug Utilization Data from 2016Q1 to 2026Q1, defined the market by route of administration as well as dosage form, and normalised the ingredient key against FDA structured active-substance data. The resulting merges were evaluated against RxNorm ingredient concepts and against a clinical assessment performed by the second author, blinded to the algorithm&rsquo;s classifications. Robustness was assessed by separating the doubted merge groups and recomputing the national measures. <b>Results.</b> Correcting route and normalising the key absorb 428 of 3,343 keys, 379 at the normalisation step, leaving 2,915 markets, and moves the share of national dispensing in near-sole markets from 14.71 to 10.54 percent, a relative reduction of 28 percent. RxNorm confirms 99.7 percent of the 294 merge groups it can evaluate (95 percent Wilson 98.1 to 99.9); the blinded co-author assessment accepts 284 of 298, 95.3 percent, a descriptive rate and not an estimate of accuracy. Separating every clinically rejected group retains 93.3 percent of the correction, and separating every doubted group at once, the most conservative specification tested, retains 77.8 percent. Nine of 26 apparent near-sole-labeler exits are reclassified, and zero of them depend on a merge the clinical reading rejects. On a population carrying 98.3 percent of linked dispensing volume, a market key built directly from RxNorm concepts reaches 10.15 percent against this paper&rsquo;s 9.66 and the uncorrected 13.30, so most of the correction is not specific to the rules used here. <b>Conclusion.</b> An administrative drug-market definition can be tested rather than assumed, and the specification-dependent variation in a naive administrative key is large, directional and quantified.</p>
@@ -34,6 +35,7 @@
   author = {Atmakuri, Vasu and Kidambi, Souseelya},
   title  = {One market, many names: entity resolution and measurement error in {US} {Medicaid} drug markets},
   year   = {2026},
+  doi    = {10.13140/RG.2.2.20385.85609},
   note   = {Preprint}
 }</pre>
 </main>
